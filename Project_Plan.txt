@@ -1,0 +1,19 @@
+PMO Project Plan
+BITS Pilani - Introduction to DevOps Lab 1
+
+Student Name: Mohit Dhotre
+
+Project Objective:
+Manage project planning and inventory using Git and GitHub.
+
+Phase 1: Planning - Week 1-2
+- Define project requirements
+- Prepare inventory list
+
+Phase 2: Execution - Week 3-6
+- Track project activities
+- Update inventory records
+
+Phase 3: Review - Week 7
+- Review project progress
+- Finalize project documentation
